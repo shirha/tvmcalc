@@ -256,6 +256,7 @@ Examples are embedded in the help panel (S&P 500 401k, Bitcoin Roth, mortgage, c
 
 5. **No beginning-of-period (annuity-due) mode**  
    All calculations assume ordinary annuities (end-of-period payments).
+   See https://www.fncalculator.com/financialcalculator?type=tvmCalculator
 
 ---
 
