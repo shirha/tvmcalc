@@ -174,11 +174,11 @@
       margin: 10%;
       border-radius: 10%;
   }
-  .modal-overlay h1 {
+  /*.modal-overlay h1 {
       color: white;
       margin: 0 auto;
       text-align: center;
-  }
+  }*/
   @media (max-width: 360px) {
     .app { width: 300px; }
     .row { grid-template-columns: 120px 24px 1fr 24px; }
@@ -188,7 +188,7 @@
 <body>
   <div class="app">
     <div class="header">
-      <img src="qr_icon2.png" id="qr-code">
+      <img src="icon-qr.jpg" id="qr-code">
       <h1>TVM Calculator</h1>
     </div>
 
@@ -321,6 +321,8 @@
     <a href="?-1,0,3,33.35,3.82,1,PERIODS,Eff">3x in &lt;4 yrs</a><br>
     This is my bull case.
     </p>
+    <a href="https://www.longtermtrends.com/bitcoin-vs-gold/" target="_blank" style="text-decoration: none;">
+    Bitcoin vs. Gold Ratio</a> ATH 40 Dec'24
     <p id="client-width"></p>
   </div>
 </div>
@@ -648,7 +650,7 @@
     help.style.display = help.style.display === "block" ? "none" : "block";
   });
 
-  // ---------- init ----------
+  // ---------- qr code ----------
 
   const qrcode = document.getElementById("qr-code");
   const overlay = document.getElementById("imageOverlay");
